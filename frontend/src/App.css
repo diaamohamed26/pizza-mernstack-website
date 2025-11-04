@@ -1,0 +1,21 @@
+/* 🔹 Change navigation arrows */
+.swiper-button-next,
+.swiper-button-prev {
+  color: #dc2626 !important; /* Tailwind red-600 */
+  transition: 0.3s;
+}
+
+.swiper-button-next:hover,
+.swiper-button-prev:hover {
+  color: #b91c1c !important; /* Tailwind red-700 */
+}
+
+/* 🔹 Change pagination bullets */
+.swiper-pagination-bullet {
+  background: #9ca3af !important; /* Tailwind gray-400 */
+  opacity: 1;
+}
+
+.swiper-pagination-bullet-active {
+  background: #dc2626 !important; /* Tailwind red-600 */
+}
